@@ -149,12 +149,6 @@ header {
   animation: fadeIn 1.5s;
 }
 
-.btn:hover {
-  background: #bfbfbf;
-  color: white;
-  transform: translateY(-3px);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-}
 
 /* About Section */
 .about-content {
@@ -165,7 +159,7 @@ header {
 
 .profile-img {
   flex: 1;
-  border-radius: 50%;
+  border-radius: 60%;
   overflow: hidden;
   border: 5px solid #d9b3ff;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
@@ -275,23 +269,10 @@ header {
   font-size: 16px;
 }
 
-.project-frame {
-  height: 450px;
+.project-img {
   width: 100%;
-  border: none;
-  background: #f5f7f9;
+  height: 300px;
   display: block;
-  position: relative;
-}
-
-.project-frame:before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 20px;
-  background: linear-gradient(rgba(0, 0, 0, 0.05), transparent);
 }
 
 .project-info {
@@ -302,11 +283,6 @@ header {
 .project-info p {
   margin-bottom: 15px;
   font-size: 16px;
-}
-
-.project-links {
-  display: flex;
-  gap: 15px;
 }
 
 .project-link {
@@ -320,15 +296,13 @@ header {
   transition: all 0.3s ease;
 }
 
-.project-link:hover {
-  background: #2c3e50;
-  transform: translateY(-3px);
-}
 
 /* Contact Section */
 .contact-section {
   background: linear-gradient(135deg, #d9b3ff, #2c3e50);
   color: white;
+  align-items: center;
+  text-align: center;
 }
 
 .contact-form {
@@ -384,10 +358,6 @@ footer {
   transition: all 0.3s;
 }
 
-.social-links a:hover {
-  background: #d9b3ff;
-  transform: translateY(-5px);
-}
 
 @keyframes fadeInDown {
   from {
